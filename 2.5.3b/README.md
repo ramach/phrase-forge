@@ -1,3 +1,5 @@
+<img width="103" height="150" alt="rag-2 5 3b" src="https://github.com/user-attachments/assets/1edeab14-26d2-4e85-a119-9582a9062732" />
+<img width="103" height="150" alt="rag-2 5 3b" src="https://github.com/user-attachments/assets/0785b02d-d855-43a9-823f-963400e42099" />
 # Phrase Forge Beta 1.1 — Phase A
 
 **Discover the language hidden inside language.**
@@ -52,4 +54,4 @@ Some proper names/pronouns can still leak through broader lexicon profiles. This
 See `docs/PHASE_A.md`, `docs/DECISION_LOG.md`, `docs/ARCHITECTURE.md`, and `KNOWN_ISSUES.md`.
 
 ### Educational learning layer
-Accepted forged words now produce a Word Card with role(s), frequency, curated definition when available, and Discovery points. The **My Vocabulary** tab stores unique discoveries and shows a cumulative Discovery Score. With PostgreSQL, a nickname carries the notebook across sessions; SQLite provides the same behavior locally.
+Accepted forged<img width="103" height="150" alt="rag-2 5 3b" src="https://github.com/user-attachments/assets/9c09cab4-49e1-4d87-91ea-40534c718e3a" /> words now produce a Word Card with role(s), frequency, curated definition when available, and Discovery points. The **My Vocabulary** tab stores unique discoveries and shows a cumulative Discovery Score. With PostgreSQL, a nickname carries the notebook across sessions; SQLite provides the same behavior locally.
