@@ -1,0 +1,298 @@
+[
+  {
+    "id": "motion-law1",
+    "title": "The Mathematical Principles of Natural Philosophy",
+    "author": "Isaac Newton",
+    "edition": "1729 English translation by Andrew Motte",
+    "section": "Axioms, or Laws of Motion — Law I",
+    "url": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)/Axioms,_or_Laws_of_Motion",
+    "passage": "Every body perseveres in its state of rest, or of uniform motion in a right line",
+    "discipline": "mechanics",
+    "tags": [
+      "motion",
+      "inertia"
+    ],
+    "transcription": "Excerpt; long s normalized to modern s.",
+    "pairs": [
+      {
+        "word1": "right",
+        "word2": "line",
+        "reason": "A right line is a straight line in this historical phrasing."
+      },
+      {
+        "word1": "body",
+        "word2": "rest",
+        "reason": "Newton describes a body remaining at rest unless acted on by a force."
+      },
+      {
+        "word1": "rest",
+        "word2": "motion",
+        "reason": "The law contrasts rest and uniform motion."
+      },
+      {
+        "word1": "state",
+        "word2": "rest",
+        "reason": "Rest is one of the states of a body described here."
+      }
+    ]
+  },
+  {
+    "id": "momentum",
+    "title": "The Mathematical Principles of Natural Philosophy",
+    "author": "Isaac Newton",
+    "edition": "1729 English translation by Andrew Motte",
+    "section": "Definitions — Definition II",
+    "url": "https://en.wikisource.org/wiki/Page:The_Mathematical_Principles_of_Natural_Philosophy_-_1729_-_Volume_1.djvu/46",
+    "passage": "The Quantity of Motion is the measure of the same, arising from the velocity and quantity of matter conjunctly.",
+    "discipline": "mechanics",
+    "tags": [
+      "momentum",
+      "motion",
+      "velocity"
+    ],
+    "transcription": "Excerpt; long s normalized to modern s.",
+    "pairs": [
+      {
+        "word1": "motion",
+        "word2": "arising",
+        "reason": "The passage describes motion quantified from velocity and quantity of matter; arising explains the origin of that measure."
+      }
+    ]
+  },
+  {
+    "id": "uniform-motion",
+    "title": "Dialogues Concerning Two New Sciences",
+    "author": "Galileo Galilei",
+    "edition": "1914 translation by Henry Crew and Alfonso de Salvio",
+    "section": "Third Day — Uniform Motion, Definition",
+    "url": "https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day",
+    "passage": "the distances traversed by the moving particle during any equal intervals of time, are themselves equal.",
+    "discipline": "mechanics",
+    "tags": [
+      "motion",
+      "time",
+      "speed"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "equal",
+        "word2": "time",
+        "reason": "Galileo defines uniform motion by equal intervals of time."
+      },
+      {
+        "word1": "intervals",
+        "word2": "time",
+        "reason": "Time intervals are used to define uniform motion."
+      },
+      {
+        "word1": "distances",
+        "word2": "time",
+        "reason": "The definition compares distances traversed during equal time intervals."
+      }
+    ]
+  },
+  {
+    "id": "gravitation",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Gravitation — Opening definition",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gravitation",
+    "passage": "with a force varying directly as the product of the masses and inversely as the square of their distances apart.",
+    "discipline": "mechanics",
+    "tags": [
+      "gravity",
+      "gravitation",
+      "force"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "force",
+        "word2": "square",
+        "reason": "The gravitational force varies inversely with the square of distance."
+      }
+    ]
+  },
+  {
+    "id": "elasticity",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Strength of Materials — Elasticity",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Strength_of_Materials",
+    "passage": "A material is elastic with regard to any applied stress if the strain disappears when the stress is removed.",
+    "discipline": "mechanics",
+    "tags": [
+      "stress",
+      "strain",
+      "elasticity"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "elastic",
+        "word2": "strain",
+        "reason": "In this passage an elastic material is one whose strain disappears as stress is removed."
+      }
+    ]
+  },
+  {
+    "id": "sound",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Sound — The Energy in a Wave Train",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sound",
+    "passage": "strain or potential energy due to change of volume of the air, partly kinetic energy due to the motion of the air",
+    "discipline": "waves",
+    "tags": [
+      "sound",
+      "waves",
+      "energy"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "strain",
+        "word2": "energy",
+        "reason": "Strain energy is the potential-energy component in a sound wave."
+      },
+      {
+        "word1": "air",
+        "word2": "motion",
+        "reason": "The motion of the air contributes kinetic energy in the wave."
+      },
+      {
+        "word1": "strain",
+        "word2": "volume",
+        "reason": "The passage relates strain energy to a change of air volume."
+      }
+    ]
+  },
+  {
+    "id": "hydro",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Hydromechanics — Historical",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hydromechanics",
+    "passage": "each particle of a fluid mass, when in equilibrium, is equally pressed in every direction",
+    "discipline": "mechanics",
+    "tags": [
+      "fluid",
+      "pressure",
+      "hydrostatics"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "fluid",
+        "word2": "mass",
+        "reason": "The passage describes a particle of a fluid mass in equilibrium."
+      },
+      {
+        "word1": "particle",
+        "word2": "mass",
+        "reason": "The particle belongs to a fluid mass."
+      }
+    ]
+  },
+  {
+    "id": "capillary",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Capillary Action — On Surface-Tension — Definition",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capillary_Action",
+    "passage": "The tension of a liquid surface across any line drawn on the surface is normal to the line",
+    "discipline": "mechanics",
+    "tags": [
+      "liquid",
+      "surface tension",
+      "capillarity"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "surface",
+        "word2": "line",
+        "reason": "The definition considers tension across a line drawn on a liquid surface."
+      }
+    ]
+  },
+  {
+    "id": "wave",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Wave — Wave motion on deep water",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wave",
+    "passage": "A system of exact equations giving a possible type of wave motion on deep water was obtained",
+    "discipline": "waves",
+    "tags": [
+      "wave",
+      "motion",
+      "water"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "deep",
+        "word2": "water",
+        "reason": "The passage discusses wave motion on deep water."
+      }
+    ]
+  },
+  {
+    "id": "heat",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Heat — Opening discussion",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Heat",
+    "passage": "a large kettleful of boiling water will evidently contain more heat than a teacupful, though both may be at the same temperature.",
+    "discipline": "thermodynamics",
+    "tags": [
+      "heat",
+      "temperature"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "boiling",
+        "word2": "water",
+        "reason": "Boiling water illustrates heat content in this historical example."
+      },
+      {
+        "word1": "more",
+        "word2": "heat",
+        "reason": "The passage compares heat content in differently sized quantities of boiling water."
+      }
+    ]
+  },
+  {
+    "id": "friction",
+    "title": "Encyclopædia Britannica, 11th edition",
+    "author": "Encyclopædia Britannica contributors",
+    "edition": "1911 edition",
+    "section": "Friction — Opening definition",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Friction",
+    "passage": "the resistance which every material surface presents to the sliding of any other such surface upon it.",
+    "discipline": "mechanics",
+    "tags": [
+      "friction",
+      "contact",
+      "resistance"
+    ],
+    "transcription": "Exact excerpt; surrounding text omitted.",
+    "pairs": [
+      {
+        "word1": "other",
+        "word2": "surface",
+        "reason": "The second material surface slides relative to the first; other modifies surface, with such intervening in the original text."
+      }
+    ]
+  }
+]
